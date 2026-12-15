@@ -1,0 +1,20 @@
+{
+  "name": "pi-live-tasks",
+  "version": "0.2.1",
+  "description": "Run background scripts, cron reminders and change-triggered wake-ups in the Pi coding agent terminal.",
+  "license": "Apache-2.0",
+  "author": { "name": "reason211", "url": "https://github.com/reason211" },
+  "homepage": "https://github.com/reason211/pi-live-tasks#readme",
+  "keywords": ["pi-package", "pi-extension", "pi-coding-agent", "cron", "ai-agents", "background-tasks", "tmux", "agent-wakeup"],
+  "repository": "github:reason211/pi-live-tasks",
+  "funding": "https://github.com/reason211/pi-live-tasks/blob/main/FUNDING.md",
+  "files": ["NOTICE", "LICENSE-MIT", "index.ts", "README.zh-CN.md", "FUNDING.md"],
+  "pi": { "extensions": ["./index.ts"] },
+  "scripts": { "test": "python3 tests/e2e.py" },
+  "dependencies": { "agent-wakeup": "^0.1.0", "agent-task-runtime": "^0.1.0" },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  }
+}
